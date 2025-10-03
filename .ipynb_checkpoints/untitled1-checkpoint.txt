@@ -1,0 +1,18 @@
+Linear regression
+gradient descent
+learning rate
+vectorization
+gradient descent for multiple linear regression
+feature scaling
+checking gradient descent for convergence
+choosing learning rate
+feature engineering
+polynomial regression
+decision boundary
+cost function for logstic regression
+simplified function for logistic regression
+problem of overfitting
+cost function with regularizatiion
+regularized linear regression
+regularized logistic regression
+
